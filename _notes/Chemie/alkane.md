@@ -2,8 +2,6 @@
 title: Alkane
 ---
 
-# Alkane
-
 ## Eigenschaften
 
 - Alkane sind gesättigte Kohlenwasserstoffe.
