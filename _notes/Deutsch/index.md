@@ -7,8 +7,9 @@ permalink: /Deutsch
 # Deutsch
 
 ## Analysieren 🔎
-- 📖 [[Einen epischen Text analysieren]] — z.B. Romanauszug, Erzählung, …
-- 🪶 [[Einen lyrischen Text analysieren]] — z.B. Gedicht, Lied, …
+- 📖 [[Einen epischen Text analysieren]] — z.B. Romanauszüge
+- 🪶 [[Einen lyrischen Text analysieren]] — z.B. Gedichte
+- 💬 [[Kommunikationsanalyse]]
 
 ## Informieren 📰
 - ℹ️ [[Einen informierenden Text verfassen]]
