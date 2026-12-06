@@ -27,7 +27,7 @@ Gesprächsergebnis       | Was wurde erreicht?
 
 ## Kommunikationsmodelle
 
-### Schulz von Thun
+### Schulz von Thun (Kommunikationsquadrat)
 
 Jede Äußerung enthält:
 
@@ -36,9 +36,7 @@ Jede Äußerung enthält:
 - Beziehung
 - Appell
 
-### Paul Watzlawick
-
-5 Axiome:
+### Paul Watzlawick (5 Axiome)
 
 1. Man kann nicht nicht kommunizieren.
 2. Jede Kommunikation hat einen Inhalts- und einen Beziehungsaspekt.
