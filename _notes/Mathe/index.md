@@ -28,6 +28,7 @@ permalink: /Mathe
 - 📈 [[Exponentialfunktionen]] – $ f(x) = \pm c \cdot a^x+b + d $
 - 🌊 [[Trigonometrische Funktionen]] – $ f(x) = a \cdot \sin(b \cdot (x - c)) + d $
 - #️⃣ [[Potenzfunktionen]] – (mit natürlichen oder negativen Exponenten) $ f(x) = a \cdot x^n + b $
+- 📊 [[Ganzrationale Funktionen]] – $ f(x) = a_n \cdot x^n + a_{n-1} \cdot x^{n-1} + ... + a_1 \cdot x + a_0 $
 
 ## Stochastik 🎲
 - 🎲 [[Statistische Daten und Darstellungen]] – Spannweite, Mittelwert, Boxplot, etc.
