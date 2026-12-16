@@ -33,6 +33,7 @@ permalink: /Latein
 - 🐉 [[Fabeln]] – Phaedrus
 - 🌿 [[Caesar]] – Bellum Gallicum
 - 🏺 [[Sallust]] – De coniuratione Catilinae
+- 🏛️ [[Cicero]] – Reden gegen Catilina
 
 ## Vokabeln 📚
 - ❓ [[Fragewörter]] – z. B. quis?, quid?, ubi?, quando?
